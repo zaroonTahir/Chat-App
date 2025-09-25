@@ -1,0 +1,151 @@
+.chat-box {
+  width: 380px;
+  height: 75vh;
+  display: flex;
+  flex-direction: column;
+  background: #f9fbff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin: auto;
+}
+
+/* Header */
+.chat-user {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.chat-user img:first-child {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.chat-user p {
+  flex: 1;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #2d2d2d;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.chat-user .dot {
+  width: 10px;
+  height: 10px;
+}
+
+.chat-user .help {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+/* Messages */
+.chat-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: #f5f8ff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Message Row */
+.message-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.message {
+  max-width: 220px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  position: relative;
+}
+
+/* Received (left) */
+.message-row.received {
+  justify-content: flex-start;
+}
+
+.message-row.received .message {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  color: #2d2d2d;
+  border-bottom-left-radius: 4px;
+}
+
+/* Sent (right) */
+.message-row.sent {
+  justify-content: flex-end;
+}
+
+.message-row.sent .message {
+  background: #4a80f0;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+/* Timestamp */
+.time {
+  display: block;
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
+
+.message-row.received .time {
+  text-align: left;
+  color: #555;
+  margin-left: 4px;
+}
+
+.message-row.sent .time {
+  text-align: right;
+  color: #666;
+  margin-right: 4px;
+}
+
+/* Input */
+.chat-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: #ffffff;
+  border-top: 1px solid #e5e5e5;
+}
+
+.chat-input input[type="text"] {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 25px;
+  border: 1px solid #d0d0d0;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.chat-input label img,
+.chat-input > img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
